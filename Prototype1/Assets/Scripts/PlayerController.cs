@@ -7,11 +7,13 @@ public class PlayerController : MonoBehaviour
     {
         
     }
-
+    public float speed = 15f;
     // Update is called once per frame
     void Update()
     {
+        
+
         // Move the vehicle forward
-        transform.Translate(Vector3.forward * Time.deltaTime * 20);
+        transform.Translate(Vector3.forward * Time.deltaTime * speed);
     }
 }
