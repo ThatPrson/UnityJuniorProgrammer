@@ -12,6 +12,7 @@ public class FollowPlayer : MonoBehaviour
     public GameObject player;
     void Update()
     {
-        transform.position = player.transform.position;
+        //offsets camera position to be above and behind the Vehicle
+        transform.position = player.transform.position + new Vector3(0, 5, -7);
     }
 }
