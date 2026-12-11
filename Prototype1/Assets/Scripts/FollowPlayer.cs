@@ -11,7 +11,7 @@ public class FollowPlayer : MonoBehaviour
     // Update is called once per frame
     public GameObject player;
     private Vector3 offset=new Vector3(0, 5, -7);
-    void Update()
+    void LateUpdate()
     {
         //offsets camera position to be above and behind the Vehicle
         transform.position = player.transform.position + offset;
