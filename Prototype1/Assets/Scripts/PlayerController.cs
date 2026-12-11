@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
     
 {
@@ -8,9 +8,10 @@ public class PlayerController : MonoBehaviour
     {
         
     }
-    public float speed = 15f;
     // Update is called once per frame
+    public float speed = 15f;
     public float turnSpeed;
+    public InputAction MoveAction;
     void Update()
     {
         
