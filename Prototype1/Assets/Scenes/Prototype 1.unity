@@ -1151,6 +1151,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 15
+  turnSpeed: 0
 --- !u!54 &1308992712
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1881,5 +1882,5 @@ SceneRoots:
   - {fileID: 698130096}
   - {fileID: 1324296395}
   - {fileID: 1654577316}
-  - {fileID: 1826685795}
   - {fileID: 17613581}
+  - {fileID: 1826685795}
