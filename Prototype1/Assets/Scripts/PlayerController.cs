@@ -3,18 +3,20 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
     
 {
+    public float speed;
+    public float turnSpeed;
+    public InputAction MoveAction;
+    public Vector2 moveInput;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        MoveAction.Enable();
     }
     // Update is called once per frame
-    public float speed = 15f;
-    public float turnSpeed;
-    public InputAction MoveAction;
+
     void Update()
     {
-        
+        moveInput = MoveAction.ReadValue<Vector2>();
 
         // Move the vehicle forward
         transform.Translate(Vector3.forward * Time.deltaTime * speed);
